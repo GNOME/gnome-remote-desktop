@@ -294,7 +294,7 @@ query_format_modifiers (GrdEglThread  *egl_thread,
   for (i = 0; i < n_formats; i++)
     {
       EGLint n_modifiers;
-      GArray *modifiers;
+      g_autoptr (GArray) modifiers = NULL;
 
       if (!eglQueryDmaBufModifiersEXT (egl_display,
                                        formats[i], 0, NULL, NULL,
@@ -308,27 +308,27 @@ query_format_modifiers (GrdEglThread  *egl_thread,
       if (n_modifiers == 0)
         {
           g_debug ("No modifiers available for format %d", formats[0]);
-          continue;
         }
-
-      modifiers = g_array_sized_new (FALSE, FALSE,
-                                     sizeof (EGLuint64KHR),
-                                     n_modifiers);
-      g_array_set_size (modifiers, n_modifiers);
-      if (!eglQueryDmaBufModifiersEXT (egl_display,
-                                       formats[i], n_modifiers,
-                                       (EGLuint64KHR *) modifiers->data,
-                                       NULL,
-                                       &n_modifiers))
+      else
         {
-          g_warning ("Failed to query modifiers for format %d",
-                     formats[0]);
-          continue;
+          modifiers = g_array_sized_new (FALSE, FALSE,
+                                         sizeof (EGLuint64KHR),
+                                         n_modifiers);
+          g_array_set_size (modifiers, n_modifiers);
+          if (!eglQueryDmaBufModifiersEXT (egl_display,
+                                           formats[i], n_modifiers,
+                                           (EGLuint64KHR *) modifiers->data,
+                                           NULL,
+                                           &n_modifiers))
+            {
+              g_warning ("Failed to query modifiers for format %d", formats[0]);
+              continue;
+            }
         }
 
       g_hash_table_insert (egl_thread->modifiers,
                            GINT_TO_POINTER (formats[i]),
-                           modifiers);
+                           g_steal_pointer (&modifiers));
     }
 
   return TRUE;
@@ -761,6 +761,13 @@ grd_egl_thread_func (gpointer user_data)
   return NULL;
 }
 
+static void
+clear_array (gpointer data)
+{
+  if (data != NULL)
+    g_array_unref ((GArray *) data);
+}
+
 GrdEglThread *
 grd_egl_thread_new (GError **error)
 {
@@ -771,8 +778,7 @@ grd_egl_thread_new (GError **error)
     g_hash_table_new_full (NULL, NULL,
                            NULL, (GDestroyNotify) replaceable_task_free);
   egl_thread->modifiers =
-    g_hash_table_new_full (NULL, NULL,
-                           NULL, (GDestroyNotify) g_array_unref);
+    g_hash_table_new_full (NULL, NULL, NULL, clear_array);
   egl_thread->drm_render_node_fd = -1;
   egl_thread->impl.drm_render_node_fd = -1;
 
@@ -1483,10 +1489,18 @@ grd_egl_thread_get_modifiers_for_format (GrdEglThread  *egl_thread,
 {
   GArray *modifiers;
 
-  modifiers = g_hash_table_lookup (egl_thread->modifiers,
-                                   GINT_TO_POINTER (format));
-  if (!modifiers)
+  if (!g_hash_table_lookup_extended (egl_thread->modifiers,
+                                     GINT_TO_POINTER (format),
+                                     NULL,
+                                     (gpointer *) &modifiers))
     return FALSE;
+
+  if (!modifiers)
+    {
+      *out_n_modifiers = 0;
+      *out_modifiers = NULL;
+      return TRUE;
+    }
 
   *out_n_modifiers = modifiers->len;
   *out_modifiers = g_memdup2 (modifiers->data,

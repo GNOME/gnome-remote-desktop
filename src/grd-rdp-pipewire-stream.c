@@ -344,7 +344,11 @@ add_format_params (GrdRdpPipeWireStream        *stream,
 
           spa_pod_builder_push_choice (pod_builder, &modifier_frame,
                                        SPA_CHOICE_Enum, 0);
-          spa_pod_builder_long (pod_builder, modifiers[0]);
+
+          if (n_modifiers > 0)
+            spa_pod_builder_long (pod_builder, modifiers[0]);
+          else
+            spa_pod_builder_long (pod_builder, DRM_FORMAT_MOD_INVALID);
 
           for (i = 0; i < n_modifiers; i++)
             {
