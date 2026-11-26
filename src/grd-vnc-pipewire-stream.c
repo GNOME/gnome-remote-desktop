@@ -169,6 +169,8 @@ grd_vnc_pw_buffer_new (struct pw_stream  *pw_stream,
   vnc_pw_buffer = g_new0 (GrdVncPwBuffer, 1);
   vnc_pw_buffer->pw_stream = pw_stream;
   vnc_pw_buffer->pw_buffer = pw_buffer;
+  vnc_pw_buffer->acquire_syncobj_fd = -1;
+  vnc_pw_buffer->release_syncobj_fd = -1;
   g_mutex_init (&vnc_pw_buffer->buffer_mutex);
 
   if (get_pw_buffer_type (pw_buffer) == SPA_DATA_DmaBuf)
