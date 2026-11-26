@@ -26,6 +26,7 @@ integration_tests_env.set('PIPEWIRE_BIN', pipewire.full_path())
 integration_tests_env.set('WIREPLUMBER_BIN', wireplumber.full_path())
 integration_tests_env.set('MUTTER_BIN', mutter.full_path())
 integration_tests_env.set('GSETTINGS_SCHEMA_DIR', fs.parent(generated_schema.full_path()))
+integration_tests_env.set('G_DEBUG', 'fatal-criticals')
 
 if have_rdp
   test_client_rdp = executable(
