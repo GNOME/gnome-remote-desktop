@@ -8,7 +8,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-remote-desktop/"
 "issues/\n"
 "POT-Creation-Date: 2026-10-21 05:05+0000\n"
-"PO-Revision-Date: 2026-11-30 14:49+0000\n"
+"PO-Revision-Date: 2026-12-03 18:09+0000\n"
 "Last-Translator: Xavi Ivars <xavi.ivars@gmail.com>\n"
 "Language-Team: Catalan (Valencian) <Catalan>\n"
 "Language: ca@valencia\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Minairó 1.16.0\n"
+"X-Generator: Minairó 1.17.0\n"
 
 #: data/org.gnome.remotedesktop.configure-system-daemon.policy.in:11
 msgid "Allow to configure gnome-remote-desktop's system daemon settings"
@@ -200,7 +200,7 @@ msgstr ""
 "sistema\n"
 "                                               per a l'inici de sessió "
 "remot\n"
-"  --help                                     - Mostra aquest text d'ajuda\n"
+"  --help                                     - Mostra este text d'ajuda\n"
 
 #: src/grd-daemon.c:1165
 msgid "GNOME Remote Desktop"
@@ -220,7 +220,7 @@ msgid ""
 "enable RDSTLS Security in your client by saving the connection settings in "
 "your client as an RDP file and set “use redirection server name:i:1” in it."
 msgstr ""
-"Aquesta connexió d'escriptori remot és insegura. Per a assegurar-la, heu "
+"Esta connexió d'escriptori remot és insegura. Per a assegurar-la, heu "
 "d'activar la seguretat RDSTLS al vostre client guardant els paràmetres de la "
 "connexió al client en forma de fitxer RDP i que continga «use redirection "
 "server name:i:1»."
@@ -283,8 +283,7 @@ msgstr "El port usat pel servidor RDP"
 #: src/org.gnome.desktop.remote-desktop.gschema.xml.in:8
 #: src/org.gnome.desktop.remote-desktop.gschema.xml.in:102
 msgid "The RDP client will connect to this port to use this RDP server."
-msgstr ""
-"El client RDP es connectarà a aquest port per a usar aquest servidor RDP."
+msgstr "El client RDP es connectarà a este port per a usar este servidor RDP."
 
 #: src/org.gnome.desktop.remote-desktop.gschema.xml.in:14
 #: src/org.gnome.desktop.remote-desktop.gschema.xml.in:108
@@ -340,7 +339,7 @@ msgstr ""
 "del canal de control de pantalla ([MS-RDPEDISP]). Els modes de compartició "
 "de pantalla permesos inclouen: * mirror-primary - Enregistra el monitor "
 "principal de la sessió d'usuari actual. * extend - Crea un monitor virtual "
-"nou que s'utilitza en la sessió d'escriptori remot. La resolució d'aquest "
+"nou que s'utilitza en la sessió d'escriptori remot. La resolució d'este "
 "monitor virtual es deriva de la configuració del monitor, presentada pel "
 "client d'escriptori remot."
 
@@ -403,8 +402,7 @@ msgid ""
 "service principal in this keytab file will be used for authentication."
 msgstr ""
 "Quan «kerberos» està habilitat com a mètode d'autenticació, s'utilitzarà el "
-"servei principal TERMSRV Kerberos en aquest fitxer keytab per a "
-"l'autenticació."
+"servei principal TERMSRV Kerberos en este fitxer keytab per a l'autenticació."
 
 #: src/org.gnome.desktop.remote-desktop.gschema.xml.in:144
 #: src/org.gnome.desktop.remote-desktop.gschema.xml.in:216
@@ -414,8 +412,7 @@ msgstr "El port usat pel servidor VNC"
 #: src/org.gnome.desktop.remote-desktop.gschema.xml.in:145
 #: src/org.gnome.desktop.remote-desktop.gschema.xml.in:217
 msgid "The VNC client will connect to this port to use this VNC server."
-msgstr ""
-"El client VNC es connectarà a aquest port per a usar aquest servidor VNC."
+msgstr "El client VNC es connectarà a este port per a usar este servidor VNC."
 
 #: src/org.gnome.desktop.remote-desktop.gschema.xml.in:151
 #: src/org.gnome.desktop.remote-desktop.gschema.xml.in:223
@@ -465,8 +462,8 @@ msgstr ""
 "El mètode d'autenticació VNC descriu com s'autentica una connexió remota. "
 "Actualment, es pot fer de dues maneres diferents: * «prompt» - demanant a "
 "l'usuari per a cada nova connexió, requerint a una persona amb accés físic a "
-"l'estació de treball que aprove explícitament la nova connexió. * «password"
-"» - demanant al client remot que proporcione una contrasenya coneguda"
+"l'estació de treball que aprove explícitament la nova connexió. * «password» "
+"- demanant al client remot que proporcione una contrasenya coneguda"
 
 #: src/org.gnome.desktop.remote-desktop.gschema.xml.in:188
 msgid "Screenshare mode of VNC connections"
@@ -495,6 +492,6 @@ msgstr ""
 "compartició de pantalla permesos inclouen: * mirror-primary - Enregistra el "
 "monitor primari de la sessió d'usuari actual. * extend - Crea un monitor "
 "virtual nou que s'utilitza per a la sessió d'escriptori remot. La resolució "
-"inicial del monitor d'aquest monitor virtual s'estableix a 1920x1080 píxels. "
+"inicial del monitor d'este monitor virtual s'estableix a 1920x1080 píxels. "
 "Els clients poden anul·lar la resolució inicial amb actualitzacions de "
 "configuració posteriors del monitor."
