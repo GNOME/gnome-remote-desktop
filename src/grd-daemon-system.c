@@ -635,19 +635,19 @@ remote_client_new (GrdDaemonSystem *daemon_system,
 }
 
 static void
-on_create_remote_display_finished (GObject      *object,
-                                   GAsyncResult *result,
-                                   gpointer      user_data)
+on_create_display_finished (GObject      *object,
+                            GAsyncResult *result,
+                            gpointer      user_data)
 {
   GrdDBusGdmRemoteDisplayFactory *proxy =
     GRD_DBUS_GDM_REMOTE_DISPLAY_FACTORY (object);
   GrdRemoteClient *remote_client = user_data;
   g_autoptr (GError) error = NULL;
 
-  if (!grd_dbus_gdm_remote_display_factory_call_create_remote_display_finish (
-         proxy, result, &error))
+  if (!grd_dbus_gdm_remote_display_factory_call_create_display_finish (
+         proxy, NULL, result, &error))
     {
-      g_warning ("[DaemonSystem] Error while calling CreateRemoteDisplay on "
+      g_warning ("[DaemonSystem] Error while calling CreateDisplay on "
                  "DisplayMananger: %s", error->message);
       abort_handover (remote_client);
     }
@@ -725,7 +725,7 @@ serialize_remote_display_properties (GrdRemoteClient *remote_client)
       GVariant *variant;
 
       variant = g_variant_new_string (remote_client->preauthenticated_user);
-      g_variant_builder_add (&builder, "{sv}", "preauthenticated-user", variant);
+      g_variant_builder_add (&builder, "{sv}", "user", variant);
     }
 
   return g_variant_builder_end (&builder);
@@ -753,11 +753,11 @@ on_incoming_new_connection (GrdRdpServer    *rdp_server,
            remote_client->id);
 
   properties_variant = serialize_remote_display_properties (remote_client);
-  grd_dbus_gdm_remote_display_factory_call_create_remote_display (
+  grd_dbus_gdm_remote_display_factory_call_create_display (
     daemon_system->remote_display_factory_proxy,
     properties_variant,
     cancellable,
-    on_create_remote_display_finished,
+    on_create_display_finished,
     remote_client);
 }
 

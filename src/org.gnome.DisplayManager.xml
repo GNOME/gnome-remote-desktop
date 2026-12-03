@@ -1,12 +1,105 @@
 <!DOCTYPE node PUBLIC "-//freedesktop//DTD D-BUS Object Introspection 1.0//EN" "http://www.freedesktop.org/standards/dbus/1.0/introspect.dtd">
 <node>
+  <!--
+      org.gnome.DisplayManager.RemoteDisplay:
+      @short_description: A object representing a headless display
+
+      A remote display is similar to a regular display typically accessed via
+      physical input devices and monitors, but where the primary access is done
+      via a remote desktop protocol.
+
+      A remote display can be created from three different locations.
+
+      * A remote display that represents a headless login greeter session is
+        created via
+        :ref:`org.gnome.DisplayManager.RemoteDisplayFactory.CreateDisplay`
+        with a ``remote-id``.
+
+      * A remote display that represents a headless user session is created
+        after a user has logged in from a remote greeter session display, if
+        there is no existing user session.
+
+      * A remote display that represents a headless user session is created via
+        :ref:`org.gnome.DisplayManager.RemoteDisplayFactory.CreateDisplay`
+        without a ``remote-id``.
+  -->
   <interface name="org.gnome.DisplayManager.RemoteDisplay">
+    <!--
+        RemoteId:
+
+        A globally unique identifier associated with this remote display.
+
+        For remote displays created from
+        :ref:`org.gnome.DisplayManager.RemoteDisplayFactory.CreateDisplay`
+        with a ``remote-id``, it is directly set from the remote ID set
+        during that call.
+
+        For remote displays created from logging in using a greeter remote
+        display, the remote ID is inherited from that greeter remote display.
+
+        For existing remote displays reused when a user logs in via a new
+        greeter remote display, the remote ID is changed to the one used in the
+        greeter remote display.
+    -->
     <property name="RemoteId" type="o" access="read"/>
+
+    <!--
+        A session identifier for the session the display runs with, as defined by
+        systemd-logind.
+    -->
     <property name="SessionId" type="s" access="read"/>
   </interface>
+
+  <!--
+      org.gnome.DisplayManager.RemoteDisplayFactory:
+      @short_description: Remote display factory
+
+      The remote display factory is an interface used for creating headless
+      login greeter sessions or headless user sessions.
+  -->
   <interface name="org.gnome.DisplayManager.RemoteDisplayFactory">
-    <method name="CreateRemoteDisplay">
+    <!--
+        CreateDisplay:
+        @properties: Options
+
+        Create a headless session.
+
+        Available options:
+
+        * ``remote-id`` (``o``)
+
+          A required, globally unique identifier to be associated with the
+          created remote display. It will be exposed as a ``RemoteId`` property
+          on the created :ref:`org.gnome.DisplayManager.RemoteDisplay`.
+          Note that while the ID is formatted as a D-Bus object path, no actual
+          D-Bus object is exposed at this path.
+          The call fails if a remote display with this ``remote-id`` already
+          exists, including when attaching to an existing user display.
+          If omitted, ``user`` must be given instead: this then creates a
+          headless session for an already authorized user, bypassing the
+          login screen. If there is currently an active graphical session for
+          that user (remote or local), the call fails.
+
+        * ``hostname`` (``s``)
+
+          An optional hostname of the remote connection associated with the 
+          to-be-created remote display.
+
+        * ``user`` (``s``)
+
+          The username of an already authenticated user. A user session will be
+          created together with a remote display with the ``RemoteId`` property
+          set on the :ref:`org.gnome.DisplayManager.RemoteDisplay` object.
+
+        Returns @id, the D-Bus object path of the created
+        :ref:`org.gnome.DisplayManager.RemoteDisplay` object, exported under
+        the display manager's object manager. Note that this is distinct from
+        the caller-provided ``remote-id``: @id is a real, exported D-Bus object,
+        whereas ``remote-id`` is not.
+    -->
+    <method name="CreateDisplay">
       <arg name="properties" direction="in" type="a{sv}"/>
+      <arg name="id" direction="out" type="o"/>
     </method>
   </interface>
 </node>
