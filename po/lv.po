@@ -2,105 +2,82 @@
 # This file is distributed under the same license as the PACKAGE package.
 #
 # SPDX-FileCopyrightText: 2022, 2024 Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-remote-desktop/issu"
-"es/\n"
-"POT-Creation-Date: 2024-09-08 16:47+0000\n"
-"PO-Revision-Date: 2024-10-01 15:28+0300\n"
-"Last-Translator: Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>\n"
-"Language-Team: Latvian <lata-l10n@googlegroups.com>\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-remote-desktop/"
+"issues/\n"
+"POT-Creation-Date: 2026-10-21 05:05+0000\n"
+"PO-Revision-Date: 2026-12-21 21:41+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <translation-team-lv@googlegroups.com>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 :"
-" 2);\n"
-"X-Generator: Lokalize 23.08.5\n"
+"Plural-Forms: nplurals=3; plural=(n%10==0 || (n%100>=11 && n%100<=19) ? 0 : "
+"n%10==1 && n%100!=11 ? 1 : 2);\n"
+"X-Generator: Poedit 3.10\n"
 
 #: data/org.gnome.remotedesktop.configure-system-daemon.policy.in:11
-msgid "Allow to configure gnome-remote-desktop's system daemon settings."
-msgstr "Ļaut konfigurēt gnome-remote-desktop sistēmas dēmona iestatījumus."
+msgid "Allow to configure gnome-remote-desktop's system daemon settings"
+msgstr "Ļaut konfigurēt gnome-remote-desktop sistēmas dēmona iestatījumus"
 
 #: data/org.gnome.remotedesktop.configure-system-daemon.policy.in:12
 msgid ""
 "Authentication is required to configure gnome-remote-desktop's system daemon "
-"settings."
+"settings"
 msgstr ""
-"Jāautentificējas, lai konfigurētu gnome-remote-desktop sistēmas dēmona"
-" iestatījumus."
+"Lai konfigurētu gnome-remote-desktop sistēmas dēmona iestatījumus, "
+"nepieciešama autentifikācija"
 
 #: data/org.gnome.remotedesktop.enable-system-daemon.policy.in:11
 msgid "Allow to enable and disable gnome-remote-desktop's system daemon"
-msgstr "Ļaut ieslēgt un izslēgt gnome-remote-desktop sistēmas dēmonu"
+msgstr "Ļaut iespējot un atspējot gnome-remote-desktop sistēmas dēmonu"
 
 #: data/org.gnome.remotedesktop.enable-system-daemon.policy.in:12
 msgid ""
 "Authentication is required to enable or disable gnome-remote-desktop's "
-"system daemon."
+"system daemon"
 msgstr ""
-"Jāautentificējas, lai ieslēgtu vai izslēgtu gnome-remote-desktop sistēmas"
-" dēmonu."
+"Lai iespējotu vai atspējotu gnome-remote-desktop sistēmas dēmonu, "
+"nepieciešama autentifikācija"
 
-#: data/org.gnome.RemoteDesktop.Handover.desktop.in:4
-#| msgid "GNOME Remote Desktop"
-msgid "GNOME Remote Desktop Handover Daemon"
-msgstr "GNOME attālā darbvirsmas nodošanas dēmons"
-
-#: src/grd-ctl.c:70
+#: src/grd-ctl.c:72
 #, c-format
 msgid "Usage: %s [OPTIONS...] COMMAND [SUBCOMMAND]...\n"
-msgstr "Lietojums: %s [OPCIJAS...] KOMANDA [APAKŠKOMANDA]...\n"
+msgstr "Lietošana: %s [OPCIJAS...] KOMANDA [APAKŠKOMANDA]...\n"
 
-#: src/grd-ctl.c:305
+#: src/grd-ctl.c:367
 msgid "Username: "
 msgstr "Lietotājvārds: "
 
-#: src/grd-ctl.c:317 src/grd-ctl.c:460
+#: src/grd-ctl.c:379 src/grd-ctl.c:537
 msgid "Password: "
 msgstr "Parole: "
 
-#: src/grd-ctl.c:590
+#: src/grd-ctl.c:667
 msgid "Commands:\n"
 msgstr "Komandas:\n"
 
-#: src/grd-ctl.c:595
-#| msgid ""
-#| "  rdp                                        - RDP subcommands:\n"
-#| "    set-port                                 - Set port the server binds "
-#| "to\n"
-#| "    enable                                   - Enable the RDP backend\n"
-#| "    disable                                  - Disable the RDP backend\n"
-#| "    set-tls-cert <path-to-cert>              - Set path to TLS "
-#| "certificate\n"
-#| "    set-tls-key <path-to-key>                - Set path to TLS key\n"
-#| "    set-credentials <username> <password>    - Set username and password\n"
-#| "                                               credentials\n"
-#| "    clear-credentials                        - Clear username and "
-#| "password\n"
-#| "                                               credentials\n"
-#| "    enable-view-only                         - Disable remote control of "
-#| "input\n"
-#| "                                               devices\n"
-#| "    disable-view-only                        - Enable remote control of "
-#| "input\n"
-#| "                                               devices\n"
-#| "    enable-port-negotiation                  - If unavailable, listen to\n"
-#| "                                               a different port\n"
-#| "    disable-port-negotiation                 - If unavailable, don't "
-#| "listen\n"
-#| "                                               to a different port\n"
-#| "\n"
+#: src/grd-ctl.c:672
 msgid ""
 "  rdp                                            - RDP subcommands:\n"
 "    set-port                                     - Set port the server binds "
 "to\n"
 "    enable                                       - Enable the RDP backend\n"
 "    disable                                      - Disable the RDP backend\n"
+"    set-auth-methods <list-of-methods>           - Set a comma separated "
+"list of\n"
+"                                                   allowed authentication "
+"methods\n"
+"                                                   (credentials, kerberos)\n"
 "    set-tls-cert <path-to-cert>                  - Set path to TLS "
 "certificate\n"
 "    set-tls-key <path-to-key>                    - Set path to TLS key\n"
+"    set-kerberos-keytab <path-to-keytab>         - Set path to a Kerberos "
+"keytab\n"
 "    set-credentials [<username> [<password>]]    - Set username and "
 "password\n"
 "                                                   credentials\n"
@@ -122,57 +99,43 @@ msgid ""
 "\n"
 msgstr ""
 "  rdp                                            - RDP apakškomandas:\n"
-"    set-port                                     - Iestatīt portu, pie kura "
-"pieslēdzas serveris\n"
-"    enable                                       - Ieslēgt RDP aizmuguri\n"
-"    disable                                      - Izslēgt RDP aizmuguri\n"
-"    set-tls-cert <ceļš-uz-serifikātu>            - Iestatīt ceļu uz TLS "
+"    set-port                                     - Iestatīt portu, kuram "
+"piesaistās serveris\n"
+"    enable                                       - Iespējot RDP aizmuguri\n"
+"    disable                                      - Atspējot RDP aizmuguri\n"
+"    set-auth-methods <metožu-saraksts>           - Iestatīt ar komatiem "
+"atdalītu\n"
+"                                                   atļauto autentifikācijas "
+"metožu\n"
+"                                                   sarakstu (credentials, "
+"kerberos)\n"
+"    set-tls-cert <ceļš-uz-sertifikātu>           - Iestatīt ceļu uz TLS "
 "sertifikātu\n"
-"    set-tls-key <ceļš-uz-atslēgu>                - Iestatīt ceļu uz TLS"
-" atslēgu\n"
-"    set-credentials [<lietotājs> [<parole>]]     - Iestatīt lietotājvārdu un "
-"paroļu\n"
-"                                               akreditācijas datus\n"
-"    clear-credentials                            - Attīrīt lietotājvārdu un "
-"paroļu\n"
-"                                               akreditācijas datus\n"
-"    enable-view-only                             - Izslēgt ievades ierīču "
+"    set-tls-key <ceļš-uz-atslēgu>                - Iestatīt ceļu uz TLS "
+"atslēgu\n"
+"    set-kerberos-keytab <ceļš-uz-keytab>         - Iestatīt ceļu uz Kerberos "
+"keytab\n"
+"    set-credentials [<lietotājs> [<parole>]]     - Iestatīt lietotājvārda un "
+"paroles\n"
+"                                                   akreditācijas datus\n"
+"    clear-credentials                            - Notīrīt lietotājvārda un "
+"paroles\n"
+"                                                   akreditācijas datus\n"
+"    enable-view-only                             - Atspējot ievades ierīču "
 "attālo\n"
-"                                               vadību\n"
-"    disable-view-only                            - Ieslēgt ievades ierīču "
+"                                                   vadību\n"
+"    disable-view-only                            - Iespējot ievades ierīču "
 "attālo\n"
-"                                               vadību\n"
-"    enable-port-negotiation                      - Ja nav pieejams,"
-" klausīties\n"
-"                                               citu portu\n"
+"                                                   vadību\n"
+"    enable-port-negotiation                      - Ja nav pieejams, "
+"klausīties\n"
+"                                                   citu portu\n"
 "    disable-port-negotiation                     - Ja nav pieejams, "
 "neklausīties\n"
-"                                               citu portu\n"
+"                                                   citu portu\n"
 "\n"
 
-#: src/grd-ctl.c:619
-#| msgid ""
-#| "  vnc                                        - VNC subcommands:\n"
-#| "    set-port                                 - Set port the server binds "
-#| "to\n"
-#| "    enable                                   - Enable the VNC backend\n"
-#| "    disable                                  - Disable the VNC backend\n"
-#| "    set-password <password>                  - Set the VNC password\n"
-#| "    clear-password                           - Clear the VNC password\n"
-#| "    set-auth-method password|prompt          - Set the authorization "
-#| "method\n"
-#| "    enable-view-only                         - Disable remote control of "
-#| "input\n"
-#| "                                               devices\n"
-#| "    disable-view-only                        - Enable remote control of "
-#| "input\n"
-#| "                                               devices\n"
-#| "    enable-port-negotiation                  - If unavailable, listen to\n"
-#| "                                               a different port\n"
-#| "    disable-port-negotiation                 - If unavailable, don't "
-#| "listen\n"
-#| "                                               to a different port\n"
-#| "\n"
+#: src/grd-ctl.c:700
 msgid ""
 "  vnc                                        - VNC subcommands:\n"
 "    set-port                                 - Set port the server binds to\n"
@@ -194,17 +157,19 @@ msgid ""
 "\n"
 msgstr ""
 "  vnc                                        - VNC apakškomandas:\n"
-"    set-port                                 - Iestatīt portu, pie kura "
-"pieslēdzas serveris\n"
-"    enable                                   - Ieslēgt VNC aizmuguri\n"
-"    disable                                  - Izslēgt VNC aizmuguri\n"
-"    set-password [<parole>]                    - Iestatīt VNC paroli\n"
-"    clear-password                           - Attīrīt VNC paroli\n"
+"    set-port                                 - Iestatīt portu, kuram "
+"piesaistās serveris\n"
+"    enable                                   - Iespējot VNC aizmuguri\n"
+"    disable                                  - Atspējot VNC aizmuguri\n"
+"    set-password [<parole>]                  - Iestatīt VNC paroli\n"
+"    clear-password                           - Notīrīt VNC paroli\n"
 "    set-auth-method password|prompt          - Iestatīt pilnvarošanas "
 "metodi\n"
-"    enable-view-only                         - Izslēgt ievades ierīču\n"
+"    enable-view-only                         - Atspējot ievades ierīču "
+"attālo\n"
 "                                               vadību\n"
-"    disable-view-only                        - Ieslēgt ievades ierīču\n"
+"    disable-view-only                        - Iespējot ievades ierīču "
+"attālo\n"
 "                                               vadību\n"
 "    enable-port-negotiation                  - Ja nav pieejams, klausīties\n"
 "                                               citu portu\n"
@@ -213,52 +178,57 @@ msgstr ""
 "                                               citu portu\n"
 "\n"
 
-#: src/grd-ctl.c:639
+#: src/grd-ctl.c:720
 msgid ""
 "  status [--show-credentials]                - Show current status\n"
 "\n"
 "Options:\n"
-"  --headless                                 - Use headless credentials "
-"storage\n"
+"  --headless                                 - Configure headless daemon\n"
+"                                               running on a user session\n"
 "  --system                                   - Configure system daemon\n"
+"                                               for remote login\n"
 "  --help                                     - Print this help text\n"
 msgstr ""
 "  status [--show-credentials]                - Rādīt pašreizējo statusu\n"
 "\n"
 "Opcijas:\n"
-"  --headless                                 - Izmantot bezdispleja "
-"akreditācijas datu krātuvi\n"
-"  --system                                   - Konfigurēt sistēmas demonu\n"
-"  --help                                     - Izdrukā šo palīdzības tekstu\n"
+"  --headless                                 - Konfigurēt bezgalvas dēmonu,\n"
+"                                               kas darbojas lietotāja "
+"sesijā\n"
+"  --system                                   - Konfigurēt sistēmas dēmonu\n"
+"                                               attālās pierakstīšanās "
+"nodrošināšanai\n"
+"  --help                                     - Izdrukāt šo palīdzības "
+"tekstu\n"
 
-#: src/grd-daemon.c:992
+#: src/grd-daemon.c:1165
 msgid "GNOME Remote Desktop"
 msgstr "GNOME attālā darbvirsma"
 
-#: src/grd-daemon-handover.c:297 src/grd-daemon-handover.c:358
+#: src/grd-daemon-handover.c:331 src/grd-daemon-handover.c:396
 #, c-format
 msgid "Continue With Insecure Connection?"
 msgstr "Turpināt ar nedrošu savienojumu?"
 
 #. Translators: Don't translate “use redirection server name:i:1”.
 #. * It's a menu option, and it's the same for all languages.
-#: src/grd-daemon-handover.c:300 src/grd-daemon-handover.c:362
+#: src/grd-daemon-handover.c:334 src/grd-daemon-handover.c:400
 #, c-format
 msgid ""
 "This Remote Desktop connection is insecure. To secure this connection, "
 "enable RDSTLS Security in your client by saving the connection settings in "
 "your client as an RDP file and set “use redirection server name:i:1” in it."
 msgstr ""
-"Šis attālās darbvirsmas savienojums ir nedrošs. Lai padarītu to drošu, savā"
-" klientā ieslēdziet RDSTLS Security, saglabājot savienojuma iestatījumus savā"
-" klientā kā RDP datni un tajā iestatiet “use redirection server name:i:1”."
+"Šis attālās darbvirsmas savienojums ir nedrošs. Lai to padarītu drošu, "
+"klientā iespējojiet RDSTLS Security: saglabājiet savienojuma iestatījumus kā "
+"RDP datni un iestatiet tajā „use redirection server name:i:1”."
 
-#: src/grd-daemon-handover.c:305 src/grd-daemon-handover.c:367
+#: src/grd-daemon-handover.c:339 src/grd-daemon-handover.c:405
 #, c-format
 msgid "Disconnect"
 msgstr "Atvienot"
 
-#: src/grd-daemon-handover.c:306 src/grd-daemon-handover.c:368
+#: src/grd-daemon-handover.c:340 src/grd-daemon-handover.c:406
 #, c-format
 msgid "Continue"
 msgstr "Turpināt"
@@ -276,61 +246,66 @@ msgid ""
 "higher priority to use port <b>%i</b>."
 msgstr ""
 "Darbvirsmas koplietošanas ports ir mainīts no <b>%i</b> uz <b>%i</b>.\n"
-"Tas tāpēc, ka attālās sesijas pakalpojums ir aktivizēts un tam uz šo portu "
-"ir augstāka  prioritāte<b>%i</b>."
+"Tas tāpēc, ka ir aktivizēts attālās sesijas pakalpojums, kuram ir augstāka "
+"prioritāte izmantot portu <b>%i</b>."
 
-#: src/grd-daemon-user.c:107 src/grd-session-vnc.c:310
+#: src/grd-daemon-user.c:107 src/grd-session-vnc.c:325
 #, c-format
 msgid "Accept"
 msgstr "Pieņemt"
 
-#: src/grd-session-vnc.c:305
+#: src/grd-session-vnc.c:320
 #, c-format
 msgid "Do you want to share your desktop?"
 msgstr "Vai vēlaties koplietot savu darbvirsmu?"
 
-#: src/grd-session-vnc.c:307
+#: src/grd-session-vnc.c:322
 #, c-format
 msgid ""
 "A user on the computer '%s' is trying to remotely view or control your "
 "desktop."
 msgstr ""
-"Lietotājs no datora “%s” mēģina attāli apskatīt vai kontrolēt jūsu "
+"Lietotājs no datora „%s” mēģina attāli apskatīt vai kontrolēt jūsu "
 "darbvirsmu."
 
-#: src/grd-session-vnc.c:309
+#: src/grd-session-vnc.c:324
 #, c-format
 msgid "Refuse"
 msgstr "Noraidīt"
 
 #: src/org.gnome.desktop.remote-desktop.gschema.xml.in:7
+#: src/org.gnome.desktop.remote-desktop.gschema.xml.in:101
 msgid "The port used by the RDP server"
 msgstr "Ports, ko izmanto RDP serveris"
 
 #: src/org.gnome.desktop.remote-desktop.gschema.xml.in:8
+#: src/org.gnome.desktop.remote-desktop.gschema.xml.in:102
 msgid "The RDP client will connect to this port to use this RDP server."
 msgstr "RDP klients savienosies ar šo portu, lai varētu izmantot RDP serveri."
 
 #: src/org.gnome.desktop.remote-desktop.gschema.xml.in:14
+#: src/org.gnome.desktop.remote-desktop.gschema.xml.in:108
 msgid "Search a different RDP port if the configured one is used"
-msgstr "Meklējiet citu RDP portu, ja konfigurētais ports jau ir aizņemts"
+msgstr "Meklēt citu RDP portu, ja konfigurētais ports jau ir aizņemts"
 
 #: src/org.gnome.desktop.remote-desktop.gschema.xml.in:15
+#: src/org.gnome.desktop.remote-desktop.gschema.xml.in:109
 msgid ""
 "When negotiate-port is set to 'true' the RDP server will attempt to listen "
 "to the first available of the next 10 ports starting from the configured one."
 msgstr ""
-"Kad negotiate-port ir iestatīts uz “patiess”, RDP serveris mēģinās "
-"klausīties uz pirmo pieejamo portu no nākamajiem 10 portiem, sākot no "
-"nokonfigurētā porta."
+"Ja negotiate-port ir iestatīts uz 'true', RDP serveris mēģinās klausīties "
+"pirmajā pieejamajā no nākamajiem 10 portiem, sākot ar konfigurēto."
 
 #: src/org.gnome.desktop.remote-desktop.gschema.xml.in:23
+#: src/org.gnome.desktop.remote-desktop.gschema.xml.in:117
 msgid "Whether the RDP backend is enabled or not"
-msgstr "Vai RDP aizmugure ir ieslēgta"
+msgstr "Vai RDP aizmugure ir iespējota"
 
 #: src/org.gnome.desktop.remote-desktop.gschema.xml.in:24
+#: src/org.gnome.desktop.remote-desktop.gschema.xml.in:118
 msgid "If set to 'true' the RDP backend will be initialized."
-msgstr "Ja iestatīts uz “patiess”, RDP aizmugure tiks inicializēta."
+msgstr "Ja iestatīts uz 'true', RDP aizmugure tiks inicializēta."
 
 #: src/org.gnome.desktop.remote-desktop.gschema.xml.in:30
 msgid "Screenshare mode of RDP connections"
@@ -351,18 +326,18 @@ msgid ""
 "resolution of this virtual monitor is derived from the monitor "
 "configuration, submitted by the remote desktop client."
 msgstr ""
-"Ekrāna koplietošanas režīms nosaka, vai RDP aizmugure atspoguļos primāro "
-"ekrānu, vai arī tiks izveidots virtuālais monitors. Virtuālā monitora "
-"sākotnējai izšķirtspējai RDP aizmugure izmantos vai nu klienta pamata datus "
-"([MS-RDPBCGR] 2.2.1.3.2) vai arī klienta monitora datus ([MS-RDPBCGR] "
-"2.2.1.3.6), atkarībā no tā, kurš ir pieejams. Kad izmanto attālo darbvirsmas "
-"sesiju ar virtuālo monitoru, klienti var mainīt virtuālā monitora "
-"izšķirtspēju sesijas laikā ar paplašinājumu Display Update Virtual Channel "
-"Extension ([MS-RDPEDISP]). Atļautie ekrāna koplietošanas režīmi iekļauj: * "
-"mirror-primary — ieraksta pašreizējās lietotāja sesijas primāro monitoru. * "
-"extend — izveido jaunu virtuālo monitoru un izmanto to attālās darbvirsmas "
-"sesijai. Šī virtuālā monitora izšķirtspēja tiek ņemta no monitora "
-"konfigurācijas, ko ir norādījis attālinātās darbvirsmas klients."
+"Ekrāna koplietošanas režīms nosaka, vai RDP aizmugure spoguļo primāro ekrānu "
+"vai arī tiek izveidots virtuālais monitors. Virtuālā monitora sākotnējai "
+"izšķirtspējai RDP aizmugure izmanto vai nu klienta pamata datus ([MS-"
+"RDPBCGR] 2.2.1.3.2), vai klienta monitora datus ([MS-RDPBCGR] 2.2.1.3.6) — "
+"atkarībā no tā, kas ir pieejams. Izmantojot attālās darbvirsmas sesiju ar "
+"virtuālo monitoru, klienti sesijas laikā var mainīt virtuālā monitora "
+"izšķirtspēju ar paplašinājumu Display Update Virtual Channel Extension ([MS-"
+"RDPEDISP]). Atļautie ekrāna koplietošanas režīmi: * mirror-primary — "
+"ierakstīt pašreizējās lietotāja sesijas primāro monitoru. * extend — "
+"izveidot jaunu virtuālo monitoru un izmantot to attālās darbvirsmas sesijai. "
+"Šī virtuālā monitora izšķirtspēja tiek noteikta pēc attālās darbvirsmas "
+"klienta iesniegtās monitoru konfigurācijas."
 
 #: src/org.gnome.desktop.remote-desktop.gschema.xml.in:57
 msgid "Path to the certificate file"
@@ -382,7 +357,7 @@ msgid "Path to the private key file"
 msgstr "Ceļš uz privātās atslēgas datni"
 
 #: src/org.gnome.desktop.remote-desktop.gschema.xml.in:73
-#: src/org.gnome.desktop.remote-desktop.gschema.xml.in:106
+#: src/org.gnome.desktop.remote-desktop.gschema.xml.in:167
 msgid "Only allow remote connections to view the screen content"
 msgstr "Attālajiem savienojumiem ļaut tikai skatīt ekrāna saturu"
 
@@ -391,51 +366,85 @@ msgid ""
 "When view-only is true, remote RDP connections cannot manipulate input "
 "devices (e.g. mouse and keyboard)."
 msgstr ""
-"Kad view-only ir iestatīts uz “patiess”, attālie RDP savienojumi nevar "
-"izmantot ievades ierīces (piemēram, peli un tastatūru)."
+"Ja view-only ir true, attālie RDP savienojumi nevar izmantot ievades ierīces "
+"(piemēram, peli un tastatūru)."
 
-#: src/org.gnome.desktop.remote-desktop.gschema.xml.in:83
+#: src/org.gnome.desktop.remote-desktop.gschema.xml.in:81
+#: src/org.gnome.desktop.remote-desktop.gschema.xml.in:124
+msgid "Allowed authentication methods"
+msgstr "Atļautās autentifikācijas metodes"
+
+#: src/org.gnome.desktop.remote-desktop.gschema.xml.in:82
+#: src/org.gnome.desktop.remote-desktop.gschema.xml.in:125
+msgid ""
+"Allowed authentication methods. Multiple may be selected to allow different "
+"authentication mechanisms. At least one authentication method must be "
+"selected."
+msgstr ""
+"Atļautās autentifikācijas metodes. Var atlasīt vairākas, lai atļautu dažādus "
+"autentifikācijas mehānismus. Jāatlasa vismaz viena autentifikācijas metode."
+
+#: src/org.gnome.desktop.remote-desktop.gschema.xml.in:90
+#: src/org.gnome.desktop.remote-desktop.gschema.xml.in:133
+msgid "A path to a Kerberos keytab file"
+msgstr "Ceļš uz Kerberos keytab datni"
+
+#: src/org.gnome.desktop.remote-desktop.gschema.xml.in:91
+#: src/org.gnome.desktop.remote-desktop.gschema.xml.in:134
+msgid ""
+"When 'kerberos' is enabled as an authentication method, the TERMSRV Kerberos "
+"service principal in this keytab file will be used for authentication."
+msgstr ""
+"Ja kā autentifikācijas metode ir iespējota 'kerberos', autentifikācijai tiks "
+"izmantots šīs keytab datnes TERMSRV Kerberos pakalpojuma principāls."
+
+#: src/org.gnome.desktop.remote-desktop.gschema.xml.in:144
+#: src/org.gnome.desktop.remote-desktop.gschema.xml.in:216
 msgid "The port used by the VNC server"
 msgstr "Ports, ko izmanto VNC serveris"
 
-#: src/org.gnome.desktop.remote-desktop.gschema.xml.in:84
+#: src/org.gnome.desktop.remote-desktop.gschema.xml.in:145
+#: src/org.gnome.desktop.remote-desktop.gschema.xml.in:217
 msgid "The VNC client will connect to this port to use this VNC server."
-msgstr "VNC klients savienosies ar šo portu, izmantojot VNC serveri."
+msgstr "VNC klients savienosies ar šo portu, lai izmantotu šo VNC serveri."
 
-#: src/org.gnome.desktop.remote-desktop.gschema.xml.in:90
+#: src/org.gnome.desktop.remote-desktop.gschema.xml.in:151
+#: src/org.gnome.desktop.remote-desktop.gschema.xml.in:223
 msgid "Search a different VNC port if the configured one is used"
-msgstr "Meklējiet citu VNC portu, ja konfigurētais ports jau ir aizņemts"
+msgstr "Meklēt citu VNC portu, ja konfigurētais ports jau ir aizņemts"
 
-#: src/org.gnome.desktop.remote-desktop.gschema.xml.in:91
+#: src/org.gnome.desktop.remote-desktop.gschema.xml.in:152
+#: src/org.gnome.desktop.remote-desktop.gschema.xml.in:224
 msgid ""
 "When negotiate-port is set to 'true' the VNC server will attempt to listen "
 "to the first available of the next 10 ports starting from the configured one."
 msgstr ""
-"Kad negotiate-port ir iestatīts uz “patiess”, VNC serveris mēģinās "
-"klausīties uz pirmo pieejamo portu no nākamajiem 10 portiem, sākot no "
-"nokonfigurētā porta."
+"Ja negotiate-port ir iestatīts uz 'true', VNC serveris mēģinās klausīties "
+"pirmajā pieejamajā no nākamajiem 10 portiem, sākot ar konfigurēto."
 
-#: src/org.gnome.desktop.remote-desktop.gschema.xml.in:99
+#: src/org.gnome.desktop.remote-desktop.gschema.xml.in:160
+#: src/org.gnome.desktop.remote-desktop.gschema.xml.in:232
 msgid "Whether the VNC backend is enabled or not"
-msgstr "Vai VNC aizmugure ir ieslēgta"
+msgstr "Vai VNC aizmugure ir iespējota"
 
-#: src/org.gnome.desktop.remote-desktop.gschema.xml.in:100
+#: src/org.gnome.desktop.remote-desktop.gschema.xml.in:161
+#: src/org.gnome.desktop.remote-desktop.gschema.xml.in:233
 msgid "If set to 'true' the VNC backend will be initialized."
-msgstr "Ja iestatīts uz “patiess”, VNC aizmugure tiks inicializēta."
+msgstr "Ja iestatīts uz 'true', VNC aizmugure tiks inicializēta."
 
-#: src/org.gnome.desktop.remote-desktop.gschema.xml.in:107
+#: src/org.gnome.desktop.remote-desktop.gschema.xml.in:168
 msgid ""
 "When view-only is true, remote VNC connections cannot manipulate input "
 "devices (e.g. mouse and keyboard)."
 msgstr ""
-"Kad view-only ir iestatīts uz “patiess”, attālie VNC savienojumi nevar "
-"izmantot ievades ierīces (piemēram, peli un tastatūru)."
+"Ja view-only ir true, attālie VNC savienojumi nevar izmantot ievades ierīces "
+"(piemēram, peli un tastatūru)."
 
-#: src/org.gnome.desktop.remote-desktop.gschema.xml.in:114
+#: src/org.gnome.desktop.remote-desktop.gschema.xml.in:175
 msgid "Method used to authenticate VNC connections"
 msgstr "Metode, kuru izmantot VNC savienojumu autentifikācijai"
 
-#: src/org.gnome.desktop.remote-desktop.gschema.xml.in:115
+#: src/org.gnome.desktop.remote-desktop.gschema.xml.in:176
 msgid ""
 "The VNC authentication method describes how a remote connection is "
 "authenticated. It can currently be done in two different ways: * prompt - by "
@@ -443,17 +452,17 @@ msgid ""
 "access to the workstation to explicitly approve the new connection. * "
 "password - by requiring the remote client to provide a known password"
 msgstr ""
-"VNC autentifikācijas metodes apraksta, kā attālie savienojumi tiek "
-"autentificēti. To pašlaik var izdarīt divos veidos: * prompt — vaicājot "
-"lietotājam pie katra savienojuma, kas prasa lietotājam ar fizisku piekļuvi "
-"darba stacijai apstiprināt jauno savienojumu. * password — pieprasa attālo "
-"klientu uzrādīt zināmo paroli"
+"VNC autentifikācijas metode nosaka, kā attālais savienojums tiek "
+"autentificēts. Pašlaik to var izdarīt divos veidos: * prompt — vaicājot "
+"lietotājam par katru jaunu savienojumu; personai ar fizisku piekļuvi "
+"darbstacijai jaunais savienojums ir tieši jāapstiprina. * password — "
+"pieprasot attālajam klientam uzrādīt zināmu paroli"
 
-#: src/org.gnome.desktop.remote-desktop.gschema.xml.in:127
+#: src/org.gnome.desktop.remote-desktop.gschema.xml.in:188
 msgid "Screenshare mode of VNC connections"
 msgstr "Ekrāna koplietošanas režīms VNC savienojumiem"
 
-#: src/org.gnome.desktop.remote-desktop.gschema.xml.in:128
+#: src/org.gnome.desktop.remote-desktop.gschema.xml.in:189
 msgid ""
 "The screenshare mode specifies, whether the VNC backend mirrors the primary "
 "screen, or whether a virtual monitor is created. For the initial resolution "
@@ -467,33 +476,13 @@ msgid ""
 "Clients can override the initial resolution with subsequent monitor "
 "configuration updates."
 msgstr ""
-"Ekrāna koplietošanas režīms nosaka, vai VNC aizmugure atspoguļos primāro "
-"ekrānu, vai arī tiks izveidots virtuālais monitors. Virtuālā monitora "
-"sākotnējai izšķirtspējai VNC aizmugure izmantos noklusējuma izmēru "
-"1920x1080. Kad izmanto attālo darbvirsmas sesiju ar virtuālo monitoru, "
-"klienti var mainīt virtuālā monitora izšķirtspēju sesijas laikā ar "
-"setDesktopSize PDU. Atļautie ekrāna koplietošanas režīmi iekļauj: * mirror-"
-"primary — ieraksta pašreizējās lietotāja sesijas primāro monitoru. * extend "
-"— izveido jaunu virtuālo monitoru un izmanto to attālās darbvirsmas sesijai. "
-"Sākotnējā izšķirtspēja šim virtuālajam monitoram tiek iestatīta uz 1920x1080 "
-"pikseļiem. Klienti var pārrakstīt sākotnējo izšķirtspēju ar konfigurācijas "
-"atjaunināšanu."
-
-#, c-format
-#~ msgid "This connection is insecure"
-#~ msgstr "Šis savienojums ir nedrošs"
-
-#, c-format
-#~| msgid ""
-#~| "Do you want to continue with an insecure connection?\n"
-#~| "To make it secure set <b><i>use redirection server name:i:1</i></b> in "
-#~| "the RDP config file."
-#~ msgid ""
-#~ "Do you want to continue with an insecure connection?\n"
-#~ "To make it secure set <b>“use redirection server name:i:1”</b> in the RDP "
-#~ "config file."
-#~ msgstr ""
-#~ "Vai vēlaties turpināt ar nedrošu savienojumu?\n"
-#~ "Lai to padarītu drošu, RDP konfigurācijas datnē iestatiet <b>use "
-#~ "redirection server name:i:1</b>."
-
+"Ekrāna koplietošanas režīms nosaka, vai VNC aizmugure spoguļo primāro ekrānu "
+"vai arī tiek izveidots virtuālais monitors. Virtuālā monitora sākotnējai "
+"izšķirtspējai VNC aizmugure izmanto noklusējuma izmēru 1920x1080 pikseļu. "
+"Izmantojot attālās darbvirsmas sesiju ar virtuālo monitoru, klienti sesijas "
+"laikā var mainīt virtuālā monitora izšķirtspēju ar setDesktopSize PDU. "
+"Atļautie ekrāna koplietošanas režīmi: * mirror-primary — ierakstīt "
+"pašreizējās lietotāja sesijas primāro monitoru. * extend — izveidot jaunu "
+"virtuālo monitoru un izmantot to attālās darbvirsmas sesijai. Šī virtuālā "
+"monitora sākotnējā izšķirtspēja ir 1920x1080 pikseļi. Klienti var pārdefinēt "
+"sākotnējo izšķirtspēju ar turpmākiem monitoru konfigurācijas atjauninājumiem."
